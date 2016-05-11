@@ -3,3 +3,20 @@
 
 This repository explains about processing data in ezDSP kit of Texas Instruments and the processed result will be stored in cloud by IoT starter kit MW302 of Marvell. Here data is sent by an android application to WAMP server. Tested codes are included with this repository.
 
+
+## 1. Android Application Setup
+
+1. Download android app from https://github.com/Prashant-Kmr/EzDSP_IoT_Starter_kit_Dew_Mobility/blob/master/HelloWorld.zip?raw=true.
+2. Import HelloWorld application in Android Studio.
+3. Connect your android mobile to laptop or PC and make sure that you have installed necessary USB drivers and enabled USB debugging mode in Developer options of Device Settings.
+4. Enable hotspot of your mobile device and connect your laptop to mobile hotspot.
+5. Check IP address by typing _ipconfig_ in command window and press enter.
+6. Note down IPv4 address.
+7. Open config.java class which is in java folder in android studio.
+8. Change IP address according to your IP address (e.g if your IPv4 address is 192.168.1.1 then change URL_ADD="http://192.168.43.226/Text/addText.php"; to URL_ADD="http://192.168.1.1/Text/addText.php";).
+9. Load the application in your android device.
+
+
+## 2. Setting up WAMP server
+
+1. Download wamp server in your laptop or PC.
