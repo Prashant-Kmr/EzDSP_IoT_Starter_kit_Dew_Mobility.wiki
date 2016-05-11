@@ -24,3 +24,5 @@ This repository explains about processing data in ezDSP kit of Texas Instruments
 3. Extract Text folder and place it in _www_ folder of _wamp_.
 4. Start WAMP server and start http://localhost/phpmyadmin/ in your browser.
 5. Create a database _textdb_ and import _textdb.sql_ from Text folder. 
+
+Once the setup is over, your android application to wamp connection will be established. Now type any text in android application and tap on _Add Text_ button. You'll see a toast message "Text added successfully", now you can see the updated text in _wamp_ server in _textdb_ database _text_ table.
