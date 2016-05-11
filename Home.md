@@ -19,4 +19,8 @@ This repository explains about processing data in ezDSP kit of Texas Instruments
 
 ## 2. Setting up WAMP server
 
-1. Download wamp server in your laptop or PC.
+1. Download WAMP server in your laptop or PC.
+2. Download necessary php files from https://github.com/Prashant-Kmr/EzDSP_IoT_Starter_kit_Dew_Mobility/blob/master/Text.zip?raw=true
+3. Extract Text folder and place it in _www_ folder of _wamp_.
+4. Start WAMP server and start http://localhost/phpmyadmin/ in your browser.
+5. Create a database _textdb_ and import _textdb.sql_ from Text folder. 
