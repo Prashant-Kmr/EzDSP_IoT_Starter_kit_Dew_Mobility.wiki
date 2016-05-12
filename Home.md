@@ -26,3 +26,13 @@ This repository explains about processing data in ezDSP kit of Texas Instruments
 5. Create a database _textdb_ and import _textdb.sql_ from Text folder. 
 
 Once the setup is over, your android application to wamp connection will be established. Now type any text in android application and tap on _Add Text_ button. You'll see a toast message "Text added successfully", now you can see the updated text in _wamp_ server in _textdb_ database _text_ table.
+
+## 3. Setting up Code Composer Studio 4
+
+1. Install CCSv4 from Development kit CD given
+2. Follow the instruction from http://www.ti.com/lit/mp4/sprc943
+3. Then follow the instruction from http://www.ti.com/lit/mp4/sprc946
+4. Once the project is created, copy and paste the files attached to the directory inside
+5. This app will read the text message from Mysql which was sent through Android device.
+6. One must change the db settings like db name, table name, user name, password, etc.,
+7. Once the project successfully compiles, test it on EZDSP attached.
